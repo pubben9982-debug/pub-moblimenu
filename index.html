@@ -17,12 +17,25 @@
     </div>
   </noscript>
 
-  <main class="shell">
+  <style>#pub-menu-entry[hidden], #pub-menu-entry [hidden] { display: none !important; }</style>
+  <section id="pub-menu-entry" class="shell">
+    <h1>Find dit Pub-ID</h1>
+    <p>Har du allerede kredit? Åbn den fane eller genvej, hvor du brugte dit Pub-ID. Behold dine browserdata.</p>
+    <p>Kan du stadig ikke finde dit ID, så spørg bartenderen. Hav gerne din optankningskvittering klar.</p>
+    <p><a id="pub-qr-entry" class="primary" href="http://192.168.0.225:5055/moblimenu" referrerpolicy="no-referrer" hidden>Ny gæst? Åbn pubbens lokale mobilmenu</a></p>
+    <button id="pub-new-id" class="primary" type="button" hidden>Ny gæst? Opret Pub-ID</button>
+    <p id="pub-entry-status" role="status"></p>
+  </section>
+  <main class="shell" id="pub-original-menu" style="display:none">
     <div class="topbar">
       <div><div class="eyebrow">CENTRAL IRISH PUB · ÅLBÆK</div><h1 id="title">Hvad har du lyst til?</h1></div>
       <select id="language" aria-label="Sprog"><option value="da">Dansk</option><option value="en">English</option><option value="de">Deutsch</option><option value="no">Norsk</option></select>
     </div>
     <section class="welcome-card"><div><div class="small-label" id="deviceLabel">Dit Pub-ID</div><div class="device-id" id="deviceId">----</div></div><button class="ghost" id="showIdBtn" type="button">Vis ID</button></section>
+    <details class="welcome-card" id="pub-existing-help">
+      <summary>Mangler du dit tidligere Pub-ID eller din kredit?</summary>
+      <p>Åbn din oprindelige fane eller genvej i samme browser. Behold dine browserdata. Spørg bartenderen, hvis du stadig mangler din kredit.</p>
+    </details>
     <section class="menu-grid">
       <button class="menu-card drinks" id="drinksBtn" type="button"><span class="icon">🍹</span><strong id="drinksTitle">Drinkskort</strong><span id="drinksText">Se drinks, øl og priser</span></button>
       <button class="menu-card jukebox" id="jukeboxBtn" type="button"><span class="icon">🎵</span><strong id="jukeboxTitle">Jukebox</strong><span id="jukeboxText">Ønsk musik fra din telefon</span></button>
@@ -45,7 +58,6 @@
       window.PUBMENU_CONFIG || {}
     );
   </script>
-  <script src="app.js?v=22"></script>
-  <script src="failsafe.js?v=6"></script>
+  <script src="entry189.js"></script>
 </body>
 </html>
